@@ -143,6 +143,22 @@ MD5sum: b6303e9030cc7d9bab006f723947a66b
 SHA1: 14c2c5b6a6611e17d27eaa904f7c991620f5f98d
 SHA256: 02d4135c2be83bff649323ba49be440f055020187974e7452a71c24ad4700c79
 
+Package: com.openminis.app
+Name: Minis
+Depends: firmware (>= 15.4)
+Description: Minis 1.41 iOS 15.4 适配版（上游 1.17 beta 基线），roothide 越狱包，免侧载续签。装前请先备份现有 Minis 数据，deb 版数据容器与侧载版不自动迁移。
+Maintainer: Axs
+Author: OpenMinis
+Section: Applications
+Architecture: iphoneos-arm64e
+Version: 1.41-1
+Installed-Size: 266976
+Filename: ./com.openminis.app_1.41-1_iphoneos-arm64e.deb
+Size: 65154456
+MD5sum: 3a5eb56b9c74743eae80cf4addea41df
+SHA1: 670bce77c9500111a8e84291f118c6089bee4398
+SHA256: 090370aee7a0b5617c9673bd14b137fa8ff5092301e18f3111d91d5f2cef1061
+
 Package: com.wcmoments.plugin
 Name: WCMoments
 Description: WCMoments jailbreak tweak
