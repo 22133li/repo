@@ -6,13 +6,13 @@ Codename: jfkf
 Architectures: iphoneos-arm64 iphoneos-arm64e
 Components: main
 Description:  往右自用源
-Date: Fri, 18 Dec 2026 05:59:10 GMT
+Date: Fri, 18 Dec 2026 11:01:50 GMT
 MD5Sum:
- bc60fe7ce4a8065fa325bb38f263bf3f             6125 Packages
- 51f9f0868e2dd3501934bab475e9fd73             2517 Packages.gz
+ b2b6dd1d882be0f7feb20fb473542fd1             6908 Packages
+ baa9028fe9b7a5bc09e7cac1faf3daba             2806 Packages.gz
 SHA1:
- f75675f3e5829bb6a34f2652a03d56dec24f8e24             6125 Packages
- 9d92175557693c4146760dd4def39081cf5ec8ea             2517 Packages.gz
+ 04dd68bb6ccdc6e821ff2adb0e6ed45cb502a253             6908 Packages
+ 4a01d130213c4385031c5e7859d2678689cfae45             2806 Packages.gz
 SHA256:
- 973f1af2e7db166589c58dac04530fee74e2959633df566f671dc4dacaadc472             6125 Packages
- 114fd22e2a6ea312f06f7ea04eeefc042fc49fc543155f6b99ea469ed747d873             2517 Packages.gz
+ cb360df2258f8b49b9417601b12970c7b9f8f6fd10de5e8e0bfe0f0f9dedbeb5             6908 Packages
+ 188ee249ffda6fa3b5c4f14f217b0a44f3a3212c9a35fbc332d9c4c62fd744a4             2806 Packages.gz
