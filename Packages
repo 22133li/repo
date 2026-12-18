@@ -189,3 +189,19 @@ MD5sum: 42a28bba58b1cda4c4e1ae6fabc7c19f
 SHA1: 4fc7d6e2968ceea76297605bcf26b5cf4f921179
 SHA256: 6587df31b45e5847a1e93a028edaf343a9b93c916935a1a48a529e3be0de7c89
 
+Package: com.openminis.app
+Name: Minis
+Depends: firmware (>= 15.4)
+Description: Minis 1.41 iOS 15.4 适配版（上游 1.17 beta 基线）完整权限越狱版：platform-application + no-sandbox + root 守护进程 minisd，agent 可经 privileged_shell 工具以 root 操作整机。数据目录 /var/mobile/Documents/com.openminis.app，与侧载版/1.41-1 不自动迁移，装前请先备份。
+Maintainer: Axs
+Author: OpenMinis
+Section: Applications
+Architecture: iphoneos-arm64e
+Version: 1.41-3
+Installed-Size: 267156
+Filename: ./com.openminis.app_1.41-3_iphoneos-arm64e.deb
+Size: 71446052
+MD5sum: 1663eef52eba8955b789c928d859566c
+SHA1: c82a14355a1d433f344a2635b4accfc93df221ba
+SHA256: e6c4fcd90e8665b5b9fce41f546969ee423716a65e90ca78d3286a993a15c2d6
+
